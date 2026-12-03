@@ -385,3 +385,13 @@ Issues and PRs are welcome. Search existing issues before opening a new one.
 ![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 [MIT](https://opensource.org/licenses/MIT)
 See [LICENSE](LICENSE) for details.
+
+
+## 📎 Limitation
+Retrieval quality depends on document source.
+Content may contain factual errors, verify important information manually.
+## 🤝 Contribute
+Submit documents, prompts and bugfixes via PR.
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)
